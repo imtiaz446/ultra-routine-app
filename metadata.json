@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ZenHabit Ultra Pro",
+  "description": "An ultra-premium, mobile-first habit tracker with security locks, XP systems, analytics, and AI-driven insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
